@@ -1,5 +1,4 @@
-`
-store = {
+``store = {
 	session = {
 	[user]: {
 		Id,
@@ -125,4 +124,3 @@ store = {
     },
 };
 
-`
