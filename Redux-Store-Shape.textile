@@ -1,0 +1,48 @@
+store = {
+	session = {},
+	spots = {
+		getAllSpots: {
+			[spotId]: {
+				spotData
+                        },
+                },
+                getASpot: {
+			[spotId]: {
+				spotData
+                                },
+                        [Images]: {
+	                        imageData
+                        },
+                        [Owner]: {
+				ownerData
+			},
+                },
+                getAUsersSpot: {
+			[spotId]: {
+				spotData
+                                },
+                        },		
+                },
+        reviews: {
+	        getSpotsReviews: {
+		         [review.id]: {
+			        reviewData,
+			        [Images]: {
+				       imageData
+                                },
+                         },
+                },
+                getUserReviews: {
+	                 [review.id]: {
+		                 reviewData,
+		                 [Spot]: {
+			               spotData
+		                 },
+		                 [Images]: {
+			               imageData
+		                 },
+                         },
+                },
+        },
+};
+
